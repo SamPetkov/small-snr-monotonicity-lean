@@ -3,6 +3,18 @@
 Companion repository for the preprint *Noise-Induced Spectral Outliers and Non-Monotonicity in SNR
 for High-Dimensional Mixture Models* (Samuil Petkov).
 
+<!-- mathematical-illustration -->
+## Can reducing the noise make an eigenvalue disappear into the crowd?
+
+An eigenvalue above the main cluster can look like evidence of a signal. Consider a four-class classifier with two tied scores and data drawn from a single Gaussian with mean zero. At high noise levels, the classifier favors points in a 120° wedge. This gives perfectly round noise a preferred direction.
+
+In the high-dimensional limit at 25 samples per dimension, both the Hessian and gradient-covariance blocks show a right outlier at every sufficiently small signal-to-noise ratio and none at sufficiently large ratios. The paper also gives a gradient-covariance counterexample with nonzero mean. The question remains open under the equal weights, orthonormal means and one component per class assumed by Ben Arous, Gheissari, Huang and Jagannath.
+
+![A round cloud of Gaussian points lights up inside a 120-degree wedge at low signal-to-noise ratios. The horizontal weighted second moment rises above the vertical one.](docs/intuition/motion.gif)
+
+The dots illustrate the gradient-covariance weights in Counterexample A and the bars approximate weighted second moments, showing the directional bias without locating the outlier. [Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Contents
 
 | File | What it is |
